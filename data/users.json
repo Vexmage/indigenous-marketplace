@@ -1,0 +1,8 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "password_hash": "$2y$10$/azQ/Z/c45F2tMhO1R5lhOQOMfwNeiOZBseHEVxH0qCwAyUyVnbqu",
+    "role": "admin"
+  }
+]

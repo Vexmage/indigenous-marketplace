@@ -1,0 +1,38 @@
+{
+  "site_name": "Indigenous Marketplace",
+  "tagline": "Art, culture, and community.",
+  "home": {
+    "hero_title": "Welcome to Our Indigenous Marketplace",
+    "hero_text": "A gathering place for Indigenous artists, makers, and community.",
+    "feature_cards": [
+      {
+        "title": "About",
+        "body": "Learn about the mission, history, and purpose of the marketplace."
+      },
+      {
+        "title": "Vendors",
+        "body": "Meet artists, makers, and cultural vendors from many communities."
+      },
+      {
+        "title": "Visit",
+        "body": "Find hours, location, and ways to get in touch."
+      }
+    ]
+  },
+  "about": {
+    "title": "About",
+    "intro": "This marketplace supports Indigenous artists and vendors by providing a welcoming place to share their work.",
+    "mission": "Our mission is to support Indigenous creativity, community connection, and cultural visibility.",
+    "history": "This marketplace grew from local community efforts to create supportive venues for artists and craftspeople."
+  },
+  "contact": {
+    "title": "Contact",
+    "address_lines": ["123 Market Street", "Your City, ST 00000"],
+    "hours_lines": ["First Sunday of every month", "10am - 4pm"],
+    "email": "info@example.com",
+    "facebook_url": "",
+    "instagram_url": "",
+    "vendor_form_url": "",
+    "vendor_pdf_url": ""
+  }
+}
